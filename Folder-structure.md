@@ -9,7 +9,7 @@
 ## Structure
 Project structure
 
-```
+```typescript
 src
 ├── app
 │   ├── pages
