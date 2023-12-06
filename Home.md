@@ -1,10 +1,5 @@
 ## Structures
 ### - [Folder](https://github.com/rbalet/angular-opinionated/wiki/folder-structure)
-#### -- [Reglements](https://github.com/rbalet/angular-opinionated/wiki/folder-structure#reglements)
-#### -- [Structure](https://github.com/rbalet/angular-opinionated/wiki/folder-structure#structure)
-#### -- [Logic explanation](https://github.com/rbalet/angular-opinionated/wiki/folder-structure#logic-explanation)
-#### -- [Core vs Shared](https://github.com/rbalet/angular-opinionated/wiki/folder-structure#core-vs-shared)
-#### -- [TsConfig paths](https://github.com/rbalet/angular-opinionated/wiki/folder-structure#tsconfig-paths)
 ### - [Component](https://github.com/rbalet/angular-opinionated/wiki/component-structure)
 ### - [Service](https://github.com/rbalet/angular-opinionated/wiki/service-structure)
 ### - [Component vs fragment vs page vs layout](https://github.com/rbalet/angular-opinionated/wiki/component-fragment-page-layout)
