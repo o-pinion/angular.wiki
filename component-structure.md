@@ -13,6 +13,7 @@ export class myComponent extends baseComponent implements ngOnInit {
   @ViewChild('myChild', {red: ViewContainerRef})
 
   @Input() myInput: any
+
   private _myInput: any
   @Input() set myInput(value: any) {
     this._myInput = value
@@ -79,13 +80,23 @@ export class myComponent extends baseComponent implements ngOnInit {
 ```
 
 ## Methods
-If, for example, a service only has one item (ex: user),  
-this **variable is named** `attributes` and `items` for an array of users.  
-In that case, methods should have a **general name** (`getAttributes`, `setAttributes`, ...).
+### Variables
+If a class only has one element (ex: user),  
+* `attributes`: For a single user
+* `items`: for an array of users.  
+*  Methods have **general purpose name**
+   *  **Good:** getAttributes()
+   *  **Bad:** getUser()
 
+### Service
+If you're using one single service for the component, use general `service` as name
+
+### Example
 ```typescript
 attributes: user
 items: user[]
+
+constructor(public service: ComponentService) {}
 
 getAttributes(): any {}  // return a single object/variable
 
