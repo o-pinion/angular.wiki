@@ -44,7 +44,7 @@ src
 This service will be **injected into the component directly**  
 ```typescript
 @Injectable()
-export class loaderService {/** ... **/}
+export class pageService {/** ... **/}
 ```
 
 ### Folder structure
