@@ -67,6 +67,9 @@ src
 │       ├── layouts
 │       │   └── [name]
 │       │    	└── [name].layout.ts
+│       ├── modals
+│       │   └── [name]
+│       │    	└── [name].modals.ts
 │       ├── pipes
 │       │   └── [name]
 │       │    	└── [name].pipe.ts
@@ -135,9 +138,10 @@ src
 | - - interfaces | Contain globally used types |
 | - - models | Type that has function let var = new MyModel({}) |
 | **shared** | Used many times by different elements |
-| - layouts | Positioning of many components |
 | - components | Imported directly by the pages (ex: footer) |
 | - fragments | Smallest piece of code, shall import something else than themself |
+| - layouts | Positioning of many components |
+| - modals | Reused modal |
 | - pipes | Converting data inside fragments / components |
 | - vendors | Third-party code |
 | **assets** | Contains static assets |
