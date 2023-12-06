@@ -117,33 +117,33 @@ src
 
 ## Logic explanation
 
-folder | description
--- | --
-**pages** | Contains different pages
-- @pages | Contains components
-- [page] | Page name (ex: home, about)
-- [page]-[name] | Contains the component
-- - state | Contains query, service and store (from [Akita](https://github.com/salesforce/akita))
-**configs** | Contains global logic, normally constant variables
-**core** | App core logic
-- guards | For restricted routes
-- store | Storing values coming from the services
-- services | Getting values from an API or a Database
-- bases | Intended to be extended
-- models |  
-- - enums | Enumeration of constant variable
-- - interfaces | Contain globally used types
-- - models | Type that has function let var = new MyModel({})
-**shared** | Used many times by different elements
-- layouts | Positioning of many components
-- components | Imported directly by the pages (ex: footer)
-- fragments | Smallest piece of code, shall import something else than themself
-- pipes | Converting data inside fragments / components
-- vendors | Third-party code
-**assets** | Contains static assets
-- fonts |  
-- i18n | International language files how to
-- icons | Contains only .svg files
+| folder | description |
+| -- | -- |
+| **pages** | Contains different pages |
+| - @pages | Contains components |
+| - [page] | Page name (ex: home, about) |
+| - [page]-[name] | Contains the component |
+| - - state | Contains query, service and store (from [Akita](https://github.com/salesforce/akita)) |
+| **configs** | Contains global logic, normally constant variables |
+| **core** | App core logic |
+| - guards | For restricted routes |
+| - store | Storing values coming from the services |
+| - services | Getting values from an API or a Database |
+| - bases | Intended to be extended |
+| - models |   |
+| - - enums | Enumeration of constant variable |
+| - - interfaces | Contain globally used types |
+| - - models | Type that has function let var = new MyModel({}) |
+| **shared** | Used many times by different elements |
+| - layouts | Positioning of many components |
+| - components | Imported directly by the pages (ex: footer) |
+| - fragments | Smallest piece of code, shall import something else than themself |
+| - pipes | Converting data inside fragments / components |
+| - vendors | Third-party code |
+| **assets** | Contains static assets |
+| - fonts |   |
+| - i18n | International language files how to |
+| - icons | Contains only .svg files |
 
 ### Core vs Shared
 #### Core
