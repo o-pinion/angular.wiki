@@ -42,7 +42,12 @@ src
 
 ### Local
 This service will be **injected into the component directly**  
+```typescript
+@Injectable()
+export class loaderService {/** ... **/}
+```
 
+### Folder structure
 ```typescript
 src
 └── app
@@ -53,6 +58,8 @@ src
             ├── [page].module.ts
             └── [page].service.ts 
 ```
+
+### Import
 ```typescript
 // [page].module.ts
 @NgModule({
