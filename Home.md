@@ -10,3 +10,5 @@
 ### - [Action](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention#action)
 ### - [Modifier](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention#modifier)
 ### - [JavaScript](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention#javascript)
+---
+## [Divers conventions](https://github.com/rbalet/angular-opinionated/wiki/conventions)
