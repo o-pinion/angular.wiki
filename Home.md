@@ -1,14 +1,14 @@
-## Structures
+## 1: Structures
 ### - [Folder](https://github.com/rbalet/angular-opinionated/wiki/folder-structure)
 ### - [Component](https://github.com/rbalet/angular-opinionated/wiki/component-structure)
 ### - [Service](https://github.com/rbalet/angular-opinionated/wiki/service-structure)
 ### - [Component vs fragment vs page vs layout](https://github.com/rbalet/angular-opinionated/wiki/component-fragment-page-layout)
 ---
-## [CSS Naming convention](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention)
+## 2: [CSS Naming convention](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention)
 ### - [Element](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention#element)
 ### - [Type](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention#type)
 ### - [Action](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention#action)
 ### - [Modifier](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention#modifier)
 ### - [JavaScript](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention#javascript)
 ---
-## [Divers conventions](https://github.com/rbalet/angular-opinionated/wiki/conventions)
+## 3: [Divers conventions](https://github.com/rbalet/angular-opinionated/wiki/conventions)
