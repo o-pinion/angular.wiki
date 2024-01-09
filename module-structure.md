@@ -3,7 +3,7 @@ Example on how the module.ts should be structured.
 
 ```typescript
 
-export function MyFactory(_myService: MyService) {
+export function myFactory(_myService: MyService) {
   return async () => await _myService.init()
 }
 
@@ -39,6 +39,12 @@ export function MyFactory(_myService: MyService) {
   ],
   providers: [
     { provide: VARIABLE, useValue: `Johndo` },
+    {
+      provide: APP_INITIALIZER,
+      useFactory: myFactory,
+      deps: [MyService],
+      multi: true,
+    },
     AnyService,
     {
       provide: BaseService,
