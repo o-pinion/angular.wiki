@@ -1,6 +1,7 @@
 ## 1: Structures
 ### - [Folder](https://github.com/rbalet/angular-opinionated/wiki/folder-structure)
 ### - [Component](https://github.com/rbalet/angular-opinionated/wiki/component-structure)
+### - [Module](https://github.com/rbalet/angular-opinionated/wiki/module-structure)
 ### - [Service](https://github.com/rbalet/angular-opinionated/wiki/service-structure)
 ### - [Component vs fragment vs page vs layout](https://github.com/rbalet/angular-opinionated/wiki/component-fragment-page-layout)
 ---
