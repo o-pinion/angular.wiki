@@ -13,3 +13,5 @@
 ### - [JavaScript](https://github.com/rbalet/angular-opinionated/wiki/CSS-Naming-convention#javascript)
 ---
 ## 3: [Divers conventions](https://github.com/rbalet/angular-opinionated/wiki/conventions)
+### - [Version](https://semver.org/)
+### - [Changelog.md](https://github.com/olivierlacan/keep-a-changelog/blob/main/CHANGELOG.md)
