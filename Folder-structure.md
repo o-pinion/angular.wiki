@@ -140,6 +140,7 @@ src
 | - - models | Type that has function let var = new MyModel({}) |
 | **shared** | Used many times by different elements |
 | - components | Imported directly by the pages (ex: footer) |
+| - directives | logic like longPress or other event listener |
 | - fragments | Smallest piece of code, shall import something else than themself |
 | - layouts | Positioning of many components |
 | - modals | Reused modal |
@@ -174,10 +175,11 @@ Remove the one you aren't using
   "@store/*": ["app/core/store/*"],
   "@models/*": ["app/core/models/*"],
   "@services/*": ["app/core/services/*"],
+  "@components/*": ["app/shared/components/*"],
+  "@directives/*": ["app/shared/directives/*"],
   "@fragments/*": ["app/shared/fragments/*"],
   "@layouts/*": ["app/shared/layouts/*"],
   "@modals/*": ["app/shared/components/modals/*"],
-  "@components/*": ["app/shared/components/*"],
   "@pipes/*": ["app/shared/pipes/*"],
   "@vendors/*": ["app/shared/vendors/*"],
   "@shared/*": ["app/shared/*"],
