@@ -10,6 +10,21 @@
 Project structure
 
 ```typescript
+public
+├── fonts
+├── i18n
+├── icons
+│   └── [name]-[direction]-[color].svg
+├── img
+│   └── components
+│       └── [page, fragment, component]-[name]
+│           └── bg-desktop.jpg
+│           └── bg-mobile.jpg
+├── js
+├── json
+├── pdf
+└── video
+
 src
 ├── app
 │   ├── pages
@@ -80,20 +95,6 @@ src
 │           │   └── [name].fragment.ts
 │           └── layouts
 │               └── [name].layout.ts
-├── assets
-│   ├── fonts
-│   ├── i18n
-│   ├── icons
-│   │   └── [name]-[direction]-[color].svg
-│   ├── img
-│   │   └── components
-│   │       └── [page, fragment, component]-[name]
-│   │           └── bg-desktop.jpg
-│   │           └── bg-mobile.jpg
-│   ├── js
-│   ├── json
-│   ├── pdf
-│   └── video
 ├── environments
 │   ├── environment.hmr.ts
 │   ├── environment.prod.ts
