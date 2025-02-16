@@ -5,9 +5,13 @@ Example on how the component.ts should be structured.
 
 ```typescript
 @component{(
+  standalone: false,
   selector: 'my-component',
   templateUrl: 'my-component.html',
   styleUrls: ['my-component.scss'], // Only if scss contains code
+  imports: [
+     // See: https://github.com/rbalet/angular-opinionated/wiki/module-structure
+  ],
 )}
 export class myComponent extends baseComponent implements ngOnInit {
   @ViewChild('myChild', {red: ViewContainerRef})
@@ -42,7 +46,7 @@ export class myComponent extends baseComponent implements ngOnInit {
     public publicClass: PublicClass,
     protected readonly _protectedClass: ProtectedClass,
     private readonly _privateClass: PrivateClass,
-    _config: heritedClass
+    _config: inheritedClass
   ) {
     super(_protectedClass, _config)
     this._privateClass.doSomething() // use "this" when calling a class / variable
@@ -121,7 +125,6 @@ populateItems(objects: any[]): void {
 deleteItem() {}
 
 updateItem() {}
-
 
 toggleTheme() {
   this.myBoolean = !this.myBoolean
