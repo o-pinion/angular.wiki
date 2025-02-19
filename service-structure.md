@@ -1,6 +1,6 @@
-Where to import which service
+## Where to import which service
 
-## Global
+### Global
 This service will be injected **only once**, could be into the `app.module.ts`  
 **Example:** `AppThemeService`, `SessionService`, `DarkModeService`, `...`
 
@@ -77,4 +77,24 @@ or
   imports: [],
   providers: [pageService], // <-- Here
 })
+```
+
+## Naming conventions
+As service communicate with the API, and this later follow a [structured logic](https://github.com/o-pinion/api/wiki), name should try to stay standardized to let us reuse the logic without adding any changes.
+
+### Methods
+```typescript
+@Injectable()
+export class myService {
+  items$ = signal<any[]>([])
+  item$ = signal<any>()
+
+  getItem() {}
+  getItems() {}
+  addItem() {}
+  addItems() {}
+  putItem() {}
+  deleteItem() {}
+  deleteItems() {}
+}
 ```
