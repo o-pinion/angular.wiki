@@ -8,12 +8,21 @@ Example on how the component.ts should be structured.
   standalone: false,
   selector: 'my-component',
   templateUrl: 'my-component.html',
-  styleUrls: ['my-component.scss'], // Only if scss contains code
+  styleUrl: 'my-component.scss', // Only if fils contains code,
+  styleUrls: ['my-component.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  providers: [
+     // See: https://github.com/o-pinion/angular/wiki/service-structure#import
+  ],
   imports: [
      // See: https://github.com/rbalet/angular-opinionated/wiki/module-structure
   ],
 )}
 export class myComponent extends baseComponent implements ngOnInit {
+  public publicClass = inject(PublicClass)
+  protected readonly _protectedClass = inject(ProtectedClass)
+  private readonly _privateClass = inject(PrivateClass)
+
   @ViewChild('myChild', {red: ViewContainerRef})
 
   @Input() myInput: any
@@ -49,6 +58,7 @@ export class myComponent extends baseComponent implements ngOnInit {
     _config: inheritedClass
   ) {
     super(_protectedClass, _config)
+
     this._privateClass.doSomething() // use "this" when calling a class / variable
   }
 
@@ -59,24 +69,21 @@ export class myComponent extends baseComponent implements ngOnInit {
 
   // 2: public methods
   publicMethod() {
-
+   
+    this.secondPublicMethod() {}
   }
 
-  // 2.2 : If the method uses another one from the same class, it should be placed under this one
+  // 2.2 : If the method uses another one from the same class, it should be placed after it
   secondPublicMethod() {
-    /**
-    * do something
-    */
-    this.publicMethod().doSomething()
   }
 
   // 3: protected methods (notice, methods should be grouped first by functionality and then per access level)
-  protected protectedMethod() {
+  protected _protectedMethod() {
 
   }
 
   // 4: private methods
-  private privateMethod() {
+  private _privateMethod() {
 
   }
 
@@ -97,36 +104,5 @@ If you're using one single service for the component, use general `service` as n
 
 ### Example
 ```typescript
-attributes: user
-items: user[]
-
 constructor(public service: ComponentService) {}
-
-getAttributes(): any {}  // return a single object/variable
-
-getItems(): any[] {}  // s -> return an array of
-
-// set a value
-setAttributes(id: number): void {
-  this.attributes = id
-}
-
-// populating an arrays
-populateItems(objects: any[]): void {
-  const items = []
-
-  this.objects.foreach(object => {
-    items.push(object)
-  })
-
-  this.items = items
-}
-
-deleteItem() {}
-
-updateItem() {}
-
-toggleTheme() {
-  this.myBoolean = !this.myBoolean
-}
 ```
