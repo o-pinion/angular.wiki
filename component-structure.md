@@ -37,7 +37,7 @@ export class myComponent extends baseComponent implements ngOnInit {
   
   @Output() myOutput: any
 
-  mySignal$ = Signal<any>() // $ for signal
+  $mySignal = Signal<any>() // $ for signal
   myObservable$: Observable // $ for observable
 
   myPublicVar: any // single variable (object/number/string/boolean)
