@@ -8,109 +8,111 @@
 ## Structure
 Project structure
 
+_Note: + indicates that the folder has additional files._
+
 ```typescript
 public
-├── fonts
-├── i18n
-├── icons
+├─+ fonts
+├─+ i18n
+├─+ icons
 │   └── [name]-[direction]-[color].svg
-├── img
-│   └── components
-│       └── [page, fragment, component]-[name]
+├─+ img
+│   └─+ components
+│       └── [page, component, ...]-[name]
 │           └── bg-desktop.jpg
 │           └── bg-mobile.jpg
-├── js
-├── json
-├── pdf
-└── video
+├─+ js
+├─+ json
+├─+ pdf
+└─+ video
 
 src
-├── app
-│   ├── pages
-│   │   ├── auth
-│   │   │   ├── auth-login
-│   │   │   ├── auth-signup
-│   │   │   ├── auth-password-request
-│   │   │   └── auth-password-reset
-│   │   └── [page]
+├─+ app
+│   ├─+ pages
+│   │   ├─+ auth
+│   │   │   ├─+ auth-login
+│   │   │   ├─+ auth-signup
+│   │   │   ├─+ auth-password-request
+│   │   │   └─+ auth-password-reset
+│   │   └─+ [page]
 │   │       ├── [page].page.html
 │   │       ├── [page].page.scss
 │   │       ├── [page].page.ts
 │   │       ├── [page].module.ts
-│   │       └── [page].[name]
+│   │       └─+ [page].[name]
 │   │           ├── [page]-[name].component.html
 │   │           ├── [page]-[name].component.scss
 │   │           ├── [page]-[name].component.ts
 │   │           ├── [page]-[name].module.ts
-│   │           └── state
+│   │           ├─+ [components, modals, ...]
+│   │           └─+ state
 │   │               ├── [name].query.ts
 │   │               ├── [name].service.ts
 │   │               └── [name].store.ts
-│   ├── configs
+│   ├─+ configs
 │   │   ├── [name].config.ts
 │   │   └── global.config.ts
-│   ├── core
-│   │   ├── animations
+│   ├─+ core
+│   │   ├─+ animations
 │   │   │   └── global.ts
-│   │   ├── interceptors
+│   │   ├─+ interceptors
 │   │   │   ├── version.interceptor.ts
 │   │   │   └── auth.interceptor.ts
-│   │   ├── guards
+│   │   ├─+ guards
 │   │   │   ├── auth.guard.ts
 │   │   │   └── admin.guard.ts
-│   │   ├── directives
+│   │   ├─+ directives
 │   │   │   └── validation.directive.ts
-│   │   ├── services
+│   │   ├─+ services
 │   │   │   ├── dal.service.ts
 │   │   │   ├── session.service.ts
 │   │   │   └── [another-api].service.ts
-│   │   └── bases
+│   │   ├─+ bases
 │   │   │   └── base-[type].[service, query, component].ts
-│   │   └── models
+│   │   └─+ models
 │   │       ├── core.enums.ts
 │   │       ├── core.d.ts // interfaces
 │   │       └── core.models.ts
 │   │       └── core.types.ts
-│   └── shared
-│       ├── components
+│   └─+ shared
+│       ├─+ components
 │       │   └── [name]
 │       │    	└── [name].component.ts
-│       ├── fragments
+│       ├─+ fragments
 │       │   └── [name]
 │       │    	└── [name].fragment.ts
-│       ├── layouts
+│       ├─+ layouts
 │       │   └── [name]
 │       │    	└── [name].layout.ts
-│       ├── modals
+│       ├─+ modals
 │       │   └── [name]
 │       │    	└── [name].modals.ts
-│       ├── pipes
+│       ├─+ pipes
 │       │   └── [name]
 │       │    	└── [name].pipe.ts
-│       └── vendors
-│           ├── components
+│       └─+ vendors
+│           ├─+ components
 │           │   └── [name].component.ts
-│           ├── fragments
+│           ├─+ fragments
 │           │   └── [name].fragment.ts
-│           └── layouts
+│           └─+ layouts
 │               └── [name].layout.ts
-├── environments
-│   ├── environment.hmr.ts
+├─+ environments
 │   ├── environment.prod.ts
 │   └── environment.ts
-└── styles
-    ├── base
+└─+ styles
+    ├─+ base
     │   ├── _colors.scss
     │   ├── _img.scss
     │   ├── _reset.scss
     │   └── _typography.scss
-    ├── components
+    ├─+ components
     │   ├── _buttons.scss
     │   └── _gallery.scss
-    ├── themes
+    ├─+ themes
     │   ├── _admin.scss
     │   └── _theme.scss
-    ├── utils
+    ├─+ utils
     │   ├── _functions.scss
     │   ├── _mixins.scss
     │   └── _variables.scss
