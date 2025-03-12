@@ -44,11 +44,7 @@ src
 │   │           ├── [page]-[name].component.scss
 │   │           ├── [page]-[name].component.ts
 │   │           ├── [page]-[name].module.ts
-│   │           ├─+ [components, modals, ...]
-│   │           └─+ state
-│   │               ├── [name].query.ts
-│   │               ├── [name].service.ts
-│   │               └── [name].store.ts
+│   │           └─+ [components, modals, ...]
 │   ├─+ configs
 │   │   ├── [name].config.ts
 │   │   └── global.config.ts
@@ -128,7 +124,6 @@ src
 | - @pages | Contains components |
 | - [page] | Page name (ex: home, about) |
 | - [page]-[name] | Contains the component |
-| - - state | Contains query, service and store (from [Akita](https://github.com/salesforce/akita)) |
 | **configs** | Contains global logic, normally constant variables |
 | **core** | App core logic |
 | - guards | For restricted routes |
