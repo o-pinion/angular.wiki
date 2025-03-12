@@ -4,7 +4,6 @@
 2. **no underscores**
 3. All **lowercase**
 4. **No special characters**
-5. Example: `home-header`
 
 ## Structure
 Project structure
