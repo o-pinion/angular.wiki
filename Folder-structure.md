@@ -137,7 +137,7 @@ src
 | **shared** | Used many times by different elements |
 | - components | Imported directly by the pages (ex: footer) |
 | - directives | logic like longPress or other event listener |
-| - fragments | Smallest piece of code, shall import something else than themself |
+| - fragments | Smallest piece of code, shall import not something else |
 | - layouts | Positioning of many components |
 | - modals | Reused modal |
 | - pipes | Converting data inside fragments / components |
