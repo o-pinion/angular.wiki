@@ -19,9 +19,7 @@ Example on how the component.ts should be structured.
   ],
 )}
 export class myComponent extends baseComponent implements ngOnInit {
-  public publicClass = inject(PublicClass)
-  protected readonly _protectedClass = inject(ProtectedClass)
-  private readonly _privateClass = inject(PrivateClass)
+  readonly #privateService = inject(PrivateService)
 
   @ViewChild('myChild', {red: ViewContainerRef})
 
@@ -52,9 +50,9 @@ export class myComponent extends baseComponent implements ngOnInit {
   private _myPublicVar: any // _ for private
 
   constructor(
-    public publicClass: PublicClass,
-    protected readonly _protectedClass: ProtectedClass,
-    private readonly _privateClass: PrivateClass,
+    public publicService: PublicService,
+    protected readonly _protectedService: ProtectedService,
+    private readonly _privateService: PrivateService,
     _config: inheritedClass
   ) {
     super(_protectedClass, _config)
