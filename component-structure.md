@@ -18,7 +18,7 @@ Example on how the component.ts should be structured.
      // See: https://github.com/rbalet/angular-opinionated/wiki/module-structure
   ],
 )}
-export class myComponent extends baseComponent implements ngOnInit {
+export class myComponent extends baseComponent implements OnInit {
   readonly publicService = inject(PublicService)
   protected readonly _protectedService = inject(ProtectedService)
   readonly #privateService = inject(PrivateService)
@@ -55,8 +55,6 @@ export class myComponent extends baseComponent implements ngOnInit {
     _config: inheritedClass
   ) {
     super(_config)
-
-    this._privateClass.doSomething() // use "this" when calling a class / variable
   }
 
   // 1: angular lifecycle hooks -> https://angular.io/guide/lifecycle-hooks
