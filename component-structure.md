@@ -52,12 +52,9 @@ export class myComponent extends baseComponent implements ngOnInit {
   private _myPublicVar: any // _ for private
 
   constructor(
-    public readonly publicService: PublicService,
-    protected readonly _protectedService: ProtectedService,
-    private readonly _privateService: PrivateService,
     _config: inheritedClass
   ) {
-    super(_protectedClass, _config)
+    super(_config)
 
     this._privateClass.doSomething() // use "this" when calling a class / variable
   }
@@ -104,5 +101,5 @@ If you're using one single service for the component, use general `service` as n
 
 ### Example
 ```typescript
-constructor(public service: ComponentService) {}
+readonly service = inject(ComponentService)
 ```
