@@ -2,7 +2,6 @@
 Example on how the module.ts should be structured.  
 
 ```typescript
-
 export function myFactory(_myService: MyService) {
   return async () => await _myService.init()
 }
@@ -11,26 +10,21 @@ export function myFactory(_myService: MyService) {
   imports: [
     CommonModule, // <-- CommunModule, NgIf, NgFor, ... does not need any comments
 
-    // Forms
-    FormsModule,
-    ReactiveFormsModule,
-    MatFormFieldModule,
-
    // Shared
-   SharedModule, // <-- Barrel import
-  
-   // Components
-   StandaloneComponent, // <-- Standalone component first
+   SharedModule, // <-- Barrel import : Do not overuse
+
+   // Components <-- Alphabetical order
    ComponentModule,
+   StandaloneComponent,
 
    // Fragments
- 
+
    // Layouts
 
    // Modals
 
    // Pipes
-   
+
    // Services
 
    // Vendors
