@@ -86,6 +86,9 @@ src
 │       ├─+ pipes
 │       │   └── [name]
 │       │    	└── [name].pipe.ts
+│       ├─+ services
+│       │   └── [name]
+│       │    	└── [name].service.ts
 │       └─+ vendors
 │           ├─+ components
 │           │   └── [name].component.ts
