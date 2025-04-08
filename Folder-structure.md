@@ -135,7 +135,7 @@ src
 | - guards | For restricted routes |
 | - store | Storing values coming from the services |
 | - services | Getting values from an API or a Database |
-| - bases | Intended to be extended |
+| - bases | Intended to be extended (inheritance) |
 | - models |   |
 | - - enums | Enumeration of constant variable |
 | - - interfaces | Contain globally used types |
