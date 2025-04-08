@@ -151,6 +151,8 @@ src
 
 
 ### Core vs Shared
+_Extended example [here](https://github.com/o-pinion/angular/wiki/service-structure)_
+
 #### Core
 Contains the code that is specific to the application and implements the Cross-Cutting Concerns of the applications.
 
@@ -158,7 +160,7 @@ Contains the code that is specific to the application and implements the Cross-C
 * Services are usually `{provideIn: 'root'}` _And therefore singelton_
 
 #### Shared
-Contains the code that could potentially be reused across different components
+Contains the code that is being reused across different components
 
 ## TsConfig paths
 Additionally, you could add the following to your [tsconfig.json](https://www.typescriptlang.org/tsconfig/#paths) file.
