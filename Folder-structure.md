@@ -161,6 +161,7 @@ Contains the code that is specific to the application and implements the Cross-C
 
 #### Shared
 Contains the code that is being reused across different components
+- Understanding the difference between [Component, fragment, page & layout](https://github.com/o-pinion/angular/wiki/component-fragment-page-layout)
 
 ## TsConfig paths
 Additionally, you could add the following to your [tsconfig.json](https://www.typescriptlang.org/tsconfig/#paths) file.
