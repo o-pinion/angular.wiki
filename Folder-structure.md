@@ -183,7 +183,7 @@ Additionally, you could add the following to your [tsconfig.json](https://www.ty
 }
 ```
 
-Summary
+## Summary
 I've done my best to be as exhaustive as my current knowledge allows. However, integrating additional libraries , such as NgRx, TanStack, and others, will inevitably require some adjustments to the architecture, though its core principles should remain largely the same.
 
 If you have any suggestions that could help others, please feel free to open a [PR](https://github.com/o-pinion/angular/pulls).
