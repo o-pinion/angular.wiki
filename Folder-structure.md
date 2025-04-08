@@ -152,7 +152,7 @@ src
 Contains the code that is specific to the application and implements the Cross-Cutting Concerns of the applications.
 
 * Should be **imported only once**, _usually into the `app.module.ts`_
-* Services are usually _`{provideIn: 'root'}` And therefore singelton_
+* Services are usually `{provideIn: 'root'}` _And therefore singelton_
 
 #### Shared
 Contains the code that could potentially be reused across different components
