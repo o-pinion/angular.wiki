@@ -120,6 +120,9 @@ src
 
 | folder | description |
 | -- | -- |
+| **public** | Contains static assets |
+| - i18n | International language files |
+| - icons | Contains only .svg files |
 | **pages** | Contains different pages |
 | - @pages | Contains components |
 | - [page] | Page name (ex: home, about) |
@@ -142,10 +145,7 @@ src
 | - modals | Reused modal |
 | - pipes | Converting data inside fragments / components |
 | - vendors | Third-party code |
-| **assets** | Contains static assets |
-| - fonts |   |
-| - i18n | International language files how to |
-| - icons | Contains only .svg files |
+
 
 ### Core vs Shared
 #### Core
@@ -158,7 +158,7 @@ Contains the code that is specific to the application and implements the Cross-C
 Contains the code that could potentially be reused across different components
 
 ## TsConfig paths
-Remove the one you aren't using
+Additionally, you could add the following to your [tsconfig.json](https://www.typescriptlang.org/tsconfig/#paths) file.
 
 ```typescript
 "baseUrl": "./src",
