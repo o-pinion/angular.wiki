@@ -183,6 +183,11 @@ Additionally, you could add the following to your [tsconfig.json](https://www.ty
 }
 ```
 
+Summary
+I've done my best to be as exhaustive as my current knowledge allows. However, integrating additional libraries , such as NgRx, TanStack, and others, will inevitably require some adjustments to the architecture, though its core principles should remain largely the same.
+
+If you have any suggestions that could help others, please feel free to open a [PR](https://github.com/o-pinion/angular/pulls).
+
 ## Acknowledgments
 * [Mathis Garberg - How to define a highly scalable folder structure for your Angular project](https://itnext.io/choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7)
 * [Radek Busa - “Where Shall I Put That?”— Core vs Shared Module in Angular](https://levelup.gitconnected.com/where-shall-i-put-that-core-vs-shared-module-in-angular-5fdad16fcecc)
