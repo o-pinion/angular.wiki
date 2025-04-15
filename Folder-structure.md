@@ -5,7 +5,7 @@
 3. All **lowercase**
 4. **No special characters**
 
-## Structure
+## The structure
 _Note: + indicates that the folder has additional files._
 
 ```typescript
@@ -117,7 +117,7 @@ src
     └── main.scss
 ```
 
-## Logic explanation
+## Logic explained
 
 | folder | description |
 | -- | -- |
@@ -160,6 +160,40 @@ Contains the code that is specific to the application and implements the Cross-C
 #### Shared
 Contains the code that is being reused across different components
 - Understanding the difference between [Component, fragment, page & layout](https://github.com/o-pinion/angular/wiki/component-fragment-page-layout)
+
+### Fragments, Layouts & pages: _Why not components only_
+_Visual example available [here](https://github.com/o-pinion/angular/wiki/component-fragment-page-layout)_
+
+In large-scale projects, the `components` folder can grow overwhelming very quickly.  
+To reduce complexity and improve maintainability, we divide components into distinct categories: 
+
+#### Fragments 
+Basic, atomic components that do **not** use any other components
+- **Examples**: `Button`, `chip`, `label`, ...
+- **Naming convention**: 
+   - File: `button.fragment.ts`
+   - Class: `ButtonFragment`
+
+#### Components
+A complex structure of elements
+- **Examples**: `Sidebar`, `Card`, `Table`, ...
+- **Naming convention**: 
+   - File: `sidebar.component.ts`
+   - Class: `SidebarComponent`
+
+#### Pages
+Route destinations, typically mapped to URLs
+- **Examples**: `Home`, `Login`, `Blogs`, ...
+- **Naming convention**: 
+   - File: `home.page.ts`
+   - Class: `HomePage`
+
+#### Layouts
+Define the structure and positioning of UI areas
+- **Examples**: Main website layout _(Sidenav, main content & footer)_, Auth layout _(logo & Centered container)_ , Article (Header, Content), ...
+- **Naming convention**: 
+  - File: `main.layout.ts`
+  - Class: `MainLayout`
 
 ## TsConfig paths
 Additionally, you could add the following to your [tsconfig.json](https://www.typescriptlang.org/tsconfig/#paths) file.
