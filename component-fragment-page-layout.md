@@ -1,22 +1,35 @@
 ## Shared
 ### Fragments
-*  Simple structure
-*  Do not contain any other fragment/component/layout
+Basic, atomic components that do **not** use any other components
+- **Examples**: `Button`, `chip`, `label`, ...
+- **Naming convention**: 
+   - File: `button.fragment.ts`
+   - Class: `ButtonFragment`
 
 ![100a535ed3d5b81c51f4b34c53fb0ccb5c76312fe4bd98413c377a4c1cd2b01d-102925](https://github.com/rbalet/angular-opinionated/assets/44493964/374b3250-3420-410d-826c-23730e87ca5e)
 
 ### Components
-*  Complex structure
-*  May be composed of multiple fragments
+A complex structure of elements
+- **Examples**: `Sidebar`, `Card`, `Table`, ...
+- **Naming convention**: 
+   - File: `sidebar.component.ts`
+   - Class: `SidebarComponent`
 
 ![Component example](https://github.com/rbalet/angular-opinionated/assets/44493964/e4982da5-3400-4f14-8620-a6967409fab5)
 
 ### Pages
-*  Complex structure
-*  Representing one single route _Require a `routing.module.ts` file_
+Route destinations, typically mapped to URLs
+- **Examples**: `Home`, `Login`, `Blogs`, ...
+- **Naming convention**: 
+   - File: `home.page.ts`
+   - Class: `HomePage`
 
 ### Layouts
-*  Intend to structure & position components/fragments/layouts together
+Define the structure and positioning of UI areas
+- **Examples**: Main website layout _(Sidenav, main content & footer)_, Auth layout _(logo & Centered container)_ , Article (Header, Content), ...
+- **Naming convention**: 
+  - File: `main.layout.ts`
+  - Class: `MainLayout`
 
 |Name|Example lg|Example sm|
 |---|---|---|
