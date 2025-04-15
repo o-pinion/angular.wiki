@@ -6,8 +6,6 @@
 4. **No special characters**
 
 ## Structure
-Project structure
-
 _Note: + indicates that the folder has additional files._
 
 ```typescript
