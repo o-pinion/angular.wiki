@@ -1,5 +1,5 @@
 ## Reglements
-### Repository name
+### Naming convention
 1. should become **increasingly more specific** as you read from left to right
 2. **no underscores**
 3. All **lowercase**
