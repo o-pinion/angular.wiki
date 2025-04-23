@@ -3,7 +3,7 @@
 ### - [Component](https://github.com/o-pinion/angular/wiki/component-structure)
 ### - [Module](https://github.com/o-pinion/angular/wiki/module-structure)
 ### - [Service](https://github.com/o-pinion/angular/wiki/service-structure)
-### - [Component vs fragment vs page vs layout](https://github.com/o-pinion/angular/wiki/component-fragment-page-layout)
+### - [Component vs page vs layout](https://github.com/o-pinion/angular/wiki/component-page-layout)
 ### - [Main](https://github.com/o-pinion/angular/wiki/main-structure)
 ---
 ## 2: [CSS Naming convention](https://github.com/o-pinion/angular/wiki/CSS-Naming-convention)
