@@ -1,6 +1,8 @@
 ## my.module.ts
 Example on how the module.ts should be structured.  
 
+`!WARNING: prefer using standalone instead`
+
 ```typescript
 export function myFactory(_myService: MyService) {
   return async () => await _myService.init()
