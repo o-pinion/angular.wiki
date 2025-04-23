@@ -28,10 +28,9 @@ src
 ├─+ app
 │   ├─+ pages
 │   │   ├─+ auth
-│   │   │   ├─+ auth-login
-│   │   │   ├─+ auth-signup
-│   │   │   ├─+ auth-password-request
-│   │   │   └─+ auth-password-reset
+│   │   │   ├─+ login
+│   │   │   ├─+ register
+│   │   │   └─+ auth-layout
 │   │   └─+ [page]
 │   │       ├── [page].page.html
 │   │       ├── [page].page.scss
@@ -72,13 +71,10 @@ src
 │       ├─+ components
 │       │   └── [name]
 │       │    	└── [name].component.ts
-│       ├─+ fragments
-│       │   └── [name]
-│       │    	└── [name].fragment.ts
 │       ├─+ layouts
 │       │   └── [name]
 │       │    	└── [name].layout.ts
-│       ├─+ modals
+│       ├─+ modals 
 │       │   └── [name]
 │       │    	└── [name].modals.ts
 │       ├─+ pipes
@@ -90,8 +86,6 @@ src
 │       └─+ vendors
 │           ├─+ components
 │           │   └── [name].component.ts
-│           ├─+ fragments
-│           │   └── [name].fragment.ts
 │           └─+ layouts
 │               └── [name].layout.ts
 ├─+ environments
@@ -125,7 +119,6 @@ src
 | - i18n | International language files |
 | - icons | Contains only .svg files |
 | **pages** | Contains different pages |
-| - @pages | Contains components |
 | - [page] | Page name (ex: home, about) |
 | - [page]-[name] | Contains the component |
 | **configs** | Contains global logic, normally constant variables |
@@ -141,14 +134,13 @@ src
 | **shared** | Used many times by different elements |
 | - components | Imported directly by the pages (ex: footer) |
 | - directives | logic like longPress or other event listener |
-| - fragments | Smallest piece of code, shall import not something else |
 | - layouts | Positioning of many components |
 | - modals | Reused modal |
-| - pipes | Converting data inside fragments / components |
+| - pipes | Converting data directly inside the html |
 | - vendors | Third-party code |
 
 
-### Core vs Shared
+### Core vs Shared vs Children
 _Extended example [here](https://github.com/o-pinion/angular/wiki/service-structure)_
 
 #### Core
@@ -159,27 +151,36 @@ Contains the code that is specific to the application and implements the Cross-C
 
 #### Shared
 Contains the code that is being reused across different components
-- Understanding the difference between [Component, fragment, page & layout](https://github.com/o-pinion/angular/wiki/component-fragment-page-layout)
+- Understanding the difference between [Component, page & layout](https://github.com/o-pinion/angular/wiki/component-page-layout)
 
-### Fragments, Layouts & pages: _Why not components only_
-_Visual example available [here](https://github.com/o-pinion/angular/wiki/component-fragment-page-layout)_
+#### Children
+Elements that are only used within a specific folder and not shared elsewhere.
+
+- **Example**: The auth might require its own dedicated layout.
+
+```typescript
+└─+ pages
+    └─+ auth
+        ├─ login
+        │  └─ login.page.ts
+        ├─ signup 
+        │  └─ signup.page.ts
+        └─ layout  
+           └─ auth.layout.ts
+```
+
+### Layouts & pages: _Why not components only_
+_Visual example available [here](https://github.com/o-pinion/angular/wiki/component-page-layout)_
 
 In large-scale projects, the `components` folder can grow overwhelming very quickly.  
 To reduce complexity and improve maintainability, we divide components into distinct categories: 
-
-#### Fragments 
-Basic, atomic components that do **not** use any other components
-- **Examples**: `Button`, `chip`, `label`, ...
-- **Naming convention**: 
-   - File: `button.fragment.ts`
-   - Class: `ButtonFragment`
-
+ 
 #### Components
-A complex structure of elements
-- **Examples**: `Sidebar`, `Card`, `Table`, ...
+What isn’t a `page` nor a `layout`
+- **Examples**: `Card`, `Sidebar`, `Table`, ...
 - **Naming convention**: 
-   - File: `sidebar.component.ts`
-   - Class: `SidebarComponent`
+   - File: `card.component.ts`
+   - Class: `CardComponent`
 
 #### Pages
 Route destinations, typically mapped to URLs
@@ -194,6 +195,16 @@ Define the structure and positioning of UI areas
 - **Naming convention**: 
   - File: `main.layout.ts`
   - Class: `MainLayout`
+
+#### Etc...
+Logical elements can also be moved into their own dedicated folder if the project requires it.
+
+_Note: Avoid creating a logical folder if it would contain three or fewer components._
+
+- **Examples**: `modals`, `buttons`, `...`
+- **Naming convention**:
+  - File: `[name].[element].ts`
+  - Class: `[Name][Element]`
 
 ## TsConfig paths
 Additionally, you could add the following to your [tsconfig.json](https://www.typescriptlang.org/tsconfig/#paths) file.
@@ -211,7 +222,6 @@ Additionally, you could add the following to your [tsconfig.json](https://www.ty
   "@services/*": ["app/core/services/*"],
   "@components/*": ["app/shared/components/*"],
   "@directives/*": ["app/shared/directives/*"],
-  "@fragments/*": ["app/shared/fragments/*"],
   "@layouts/*": ["app/shared/layouts/*"],
   "@modals/*": ["app/shared/components/modals/*"],
   "@pipes/*": ["app/shared/pipes/*"],
