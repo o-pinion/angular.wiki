@@ -1,15 +1,6 @@
 ## Shared
-### Fragments
-Basic, atomic components that do **not** use any other components
-- **Examples**: `Button`, `chip`, `label`, ...
-- **Naming convention**: 
-   - File: `button.fragment.ts`
-   - Class: `ButtonFragment`
-
-![100a535ed3d5b81c51f4b34c53fb0ccb5c76312fe4bd98413c377a4c1cd2b01d-102925](https://github.com/rbalet/angular-opinionated/assets/44493964/374b3250-3420-410d-826c-23730e87ca5e)
-
 ### Components
-A complex structure of elements
+What isn't a `page` nor a `layout`
 - **Examples**: `Sidebar`, `Card`, `Table`, ...
 - **Naming convention**: 
    - File: `sidebar.component.ts`
