@@ -86,14 +86,17 @@ As service communicate with the API, and this later follow a [structured logic](
 ```typescript
 @Injectable()
 export class myService {
-  items$ = signal<any[]>([])
-  item$ = signal<any>()
+  $items = signal<any[]>([])
+  $item = signal<any>()
 
   getItem() {}
   getItems() {}
+
   addItem() {}
   addItems() {}
+
   putItem() {}
+
   deleteItem() {}
   deleteItems() {}
 }
