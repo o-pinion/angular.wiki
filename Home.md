@@ -15,5 +15,5 @@
 ---
 ## 3: [Divers conventions](https://github.com/o-pinion/angular/wiki/conventions)
 ### - [Version](https://semver.org/)
-### - [Changelog.md](https://github.com/olivierlacan/keep-a-changelog/blob/main/CHANGELOG.md)
-### - [Commit](https://www.conventionalcommits.org/en/v1.0.0/)
+### - [Commit](https://www.conventionalcommits.org/)
+### - [Changelog](https://github.com/o-pinion/angular/wiki/changelog)
