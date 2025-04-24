@@ -1,7 +1,7 @@
 ## 1: Structures
 ### - [Folder](https://github.com/o-pinion/angular/wiki/folder-structure)
 ### - [Component](https://github.com/o-pinion/angular/wiki/component-structure)
-### - [Module](https://github.com/o-pinion/angular/wiki/module-structure)
+### - [Module _(Deprecated)_](https://github.com/o-pinion/angular/wiki/module-structure)
 ### - [Service](https://github.com/o-pinion/angular/wiki/service-structure)
 ### - [Component vs page vs layout](https://github.com/o-pinion/angular/wiki/component-page-layout)
 ### - [Main](https://github.com/o-pinion/angular/wiki/main-structure)
