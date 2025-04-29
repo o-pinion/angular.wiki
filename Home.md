@@ -13,7 +13,8 @@
 ### - [Modifier](https://github.com/o-pinion/angular/wiki/CSS-Naming-convention#modifier)
 ### - [JavaScript](https://github.com/o-pinion/angular/wiki/CSS-Naming-convention#javascript)
 ---
-## 3: [Divers conventions](https://github.com/o-pinion/angular/wiki/conventions)
+## 3: [Conventions](https://github.com/o-pinion/angular/wiki/conventions)
 ### - [Version](https://semver.org/)
 ### - [Commit](https://www.conventionalcommits.org/)
 ### - [Changelog](https://github.com/o-pinion/angular/wiki/CHANGELOG.md)
+*** - [CSS Naming](https://getbem.com/)
