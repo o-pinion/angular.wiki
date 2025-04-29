@@ -17,4 +17,4 @@
 ### - [Version](https://semver.org/)
 ### - [Commit](https://www.conventionalcommits.org/)
 ### - [Changelog](https://github.com/o-pinion/angular/wiki/CHANGELOG.md)
-*** - [CSS Naming](https://getbem.com/)
+### - [CSS Naming](https://getbem.com/)
