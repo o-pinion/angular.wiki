@@ -73,4 +73,4 @@ _Normally not part of the versioning_
 
 ---
 
-_Inspired from [Nx Release](https://nx.dev/nx-release)._
+_Inspired from [Nx Release](https://nx.dev/features/manage-releases)._
