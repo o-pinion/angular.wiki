@@ -1,8 +1,11 @@
 ## Where to import which service
 
 ### Global
-This service will be injected **only once**, could be into the `app.module.ts`  
-**Example:** `AppThemeService`, `SessionService`, `DarkModeService`, `...`
+Contains the code that is imported only once and used across the entire application  
+- Should be imported only once, usually into the `app.module.ts` 
+- Services are `{provideIn: 'root'}` And therefore singletons
+
+**Example:** AppThemeService, SessionService, DarkModeService, ...
 
 ```typescript
 @Injectable({
@@ -24,7 +27,7 @@ src
 
 ### Shared
 Meant to be **imported multiple time** across the project  
-**Example:** `loaderService`, `qrCodeService`, `...`
+**Example:** `userService`, `labelService`, `...`
 
 ```typescript
 @Injectable()
