@@ -1,9 +1,19 @@
 ## Reglements
-### Naming convention
-1. should become **increasingly more specific** as you read from left to right
-2. **no underscores**
-3. All **lowercase**
-4. **No special characters**
+### Naming convention: Folders & Files
+* **kebab-case**
+* should become **increasingly more specific** as you read from **left to right**
+
+
+```typescript
+// Example
+src
+└─+ app
+    └─+ pages
+       └─+ home
+           ├── home.page.ts
+           └─+ home-descriptipn
+               └── home-description.component.ts
+```
 
 ## The structure
 _Note: + indicates that the folder has additional files._
@@ -36,7 +46,7 @@ src
 │   │       ├── [page].page.scss
 │   │       ├── [page].page.ts
 │   │       ├── [page].module.ts
-│   │       └─+ [page].[name]
+│   │       └─+ [page]-[name]
 │   │           ├── [page]-[name].component.html
 │   │           ├── [page]-[name].component.scss
 │   │           ├── [page]-[name].component.ts
@@ -141,8 +151,6 @@ src
 
 
 ### Core vs Shared vs Children
-_Extended example [here](https://github.com/o-pinion/angular/wiki/service-structure)_
-
 #### Core
 Contains the code that is specific to the application and implements the Cross-Cutting Concerns of the applications.
 
@@ -156,9 +164,8 @@ Contains the code that is being reused across different components
 #### Children
 Elements that are only used within a specific folder and not shared elsewhere.
 
-- **Example**: The auth might require its own dedicated layout.
-
 ```typescript
+// Example: Auth might require its own dedicated layout
 └─+ pages
     └─+ auth
         ├─ login
