@@ -25,6 +25,7 @@ export class myComponent extends baseComponent implements OnInit {
 
   @ViewChild('myChild', {red: ViewContainerRef})
 
+  readonly myInput = input()
   @Input() myInput: any
 
   private _myInput: any
@@ -35,6 +36,7 @@ export class myComponent extends baseComponent implements OnInit {
     return this._myInput
   }
   
+  readonly myOutPut = output()
   @Output() myOutput: any
 
   $mySignal = Signal<any>() // $ for signal
