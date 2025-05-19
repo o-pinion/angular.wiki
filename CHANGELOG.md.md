@@ -1,3 +1,4 @@
+# Standard
 ## MAJOR.MINOR.PATCH (yyyy-mm-dd)
 
 ### ✨ Type
@@ -9,7 +10,7 @@
 - FirstName LastName [@username](https://github.com/username)
 
 ---
-
+# Example
 ## 1.0.0 (2025-04-24)
 
 ### 🚀 Features
@@ -35,7 +36,7 @@
 - Raphaël Balet [@rbalet](https://github.com/rbalet)
 
 ---
-_Normally not part of the versioning_
+# Optional
 
 ## 1.0.2 (2025-05-24)
 
