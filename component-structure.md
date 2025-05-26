@@ -51,7 +51,7 @@ export class myComponent extends baseComponent implements OnInit {
 
   protected _myProtectedVar: any // _ for protected
 
-  private _myPublicVar: any // _ for private
+  #myPublicVar: any // _ for private
 
   constructor(
     _config: inheritedClass
@@ -80,7 +80,7 @@ export class myComponent extends baseComponent implements OnInit {
   }
 
   // 4: private methods
-  private _privateMethod() {
+  private #privateMethod() {
 
   }
 
