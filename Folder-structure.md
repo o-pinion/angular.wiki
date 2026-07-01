@@ -10,7 +10,7 @@ src
 └─+ app
     └─+ pages
        └─+ home
-           ├── home.page.ts
+           ├── home.route.ts
            └─+ home-descriptipn
                └── home-description.component.ts
 ```
@@ -36,21 +36,23 @@ public
 
 src
 ├─+ app
-│   ├─+ pages
+│   ├─+ routes
 │   │   ├─+ auth
 │   │   │   ├─+ login
 │   │   │   ├─+ register
 │   │   │   └─+ auth-layout
-│   │   └─+ [page]
-│   │       ├── [page].page.html
-│   │       ├── [page].page.scss
-│   │       ├── [page].page.ts
-│   │       ├── [page].module.ts
-│   │       └─+ [page]-[name]
-│   │           ├── [page]-[name].component.html
-│   │           ├── [page]-[name].component.scss
-│   │           ├── [page]-[name].component.ts
-│   │           ├── [page]-[name].module.ts
+│   │   └─+ _public
+│   │   └─+ admin
+│   │   └─+ [route]
+│   │       ├── [route].route.html
+│   │       ├── [route].route.scss
+│   │       ├── [route].route.ts
+│   │       ├── [route].module.ts
+│   │       └─+ [route]-[name]
+│   │           ├── [route]-[name].component.html
+│   │           ├── [route]-[name].component.scss
+│   │           ├── [route]-[name].component.ts
+│   │           ├── [route]-[name].module.ts
 │   │           └─+ [components, modals, ...]
 │   ├─+ configs
 │   │   ├── [name].config.ts
@@ -128,9 +130,10 @@ src
 | **public** | Contains static assets |
 | - i18n | International language files |
 | - icons | Contains only .svg files |
-| **pages** | Contains different pages |
-| - [page] | Page name (ex: home, about) |
-| - [page]-[name] | Contains the component |
+| **Routes** | Contains different routes/pages |
+| - [_public] | Use `_` when the folder isn't represented in the url |
+| - [route] | Page name (ex: home, about) |
+| - [route]-[name] | Contains the component |
 | **configs** | Contains global logic, normally constant variables |
 | **core** | App core logic |
 | - guards | For restricted routes |
@@ -166,7 +169,7 @@ Elements that are only used within a specific folder and not shared elsewhere.
 
 ```typescript
 // Example: Auth might require its own dedicated layout
-└─+ pages
+└─+ routes
     └─+ auth
         ├─ login
         │  └─ login.page.ts
@@ -220,7 +223,7 @@ Additionally, you could add the following to your [tsconfig.json](https://www.ty
 "baseUrl": "./src",
 "paths": {
   "@auth/*": ["app/pages/auth/*"],
-  "@pages/*": ["app/pages/*"],
+  "@routes/*": ["app/routes/*"],
   "@configs/*": ["app/configs/*"],
   "@bases/*": ["app/core/bases/*"],
   "@guards/*": ["app/core/guards/*"],
